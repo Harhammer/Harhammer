@@ -2,10 +2,6 @@
 
 Co-founder @ **[Oktonex](https://oktonex.com)** — frontier AI for industrial robotics, built from Tübingen / Cyber Valley.
 
-### Now
-
-Building unified latent world models for industrial manipulation. Heterogeneous human-and-robot interaction data, deployed through high-mix low-volume manufacturing cells.
-
 ### Background
 
 - **Founding engineer and Team Lead @ Organifarms** — Building strawberry-harvesting robots from scratch
